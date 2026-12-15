@@ -749,8 +749,6 @@ Selain itu, penelusuran graph dapat dilakukan dengan BFS yang bekerja per level 
 
 ## Referensi
 
-[1] T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, *Introduction to Algorithms*, 4th ed. Cambridge, MA, USA: MIT Press, 2022.
+[1] T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein, *Introduction to Algorithms*, 4th ed. Cambridge, MA: The MIT Press, 2022.
 
-[2] A. Drozdek, *Data Structures and Algorithms in C++*, 4th ed. Boston, MA, USA: Cengage Learning, 2013.
-
-[3] M. A. Weiss, *Data Structures and Algorithm Analysis in C++*, 4th ed. Upper Saddle River, NJ, USA: Pearson, 2014.
+[2] OpenDSA, “Graph Traversals,” Virginia Tech. [Online]. Available: https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all-0013bb43-a12f-4ab3-9b86-73b317f1e37e/fall-2024/Public_OpenDSA_F24/html/GraphTraversal.html
