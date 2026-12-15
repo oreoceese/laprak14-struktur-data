@@ -648,7 +648,7 @@ Pada `main1.cpp`, delapan node (A sampai H) dimasukkan ke graph, lalu sepuluh ed
 ### Output Unguided 1 :
 
 ##### Output 
-![Screenshot Output Unguided 1](output main1.png)
+![Screenshot Output Unguided 1](output%20main1.png)
 
 
 ### 2. 
@@ -693,7 +693,7 @@ Pada `main2.cpp`, graph dibuat sama seperti soal 1, lalu program memanggil `Prin
 ### Output Unguided 2 :
 
 #### Output
-![Screenshot Output Unguided 2](output main2.png)
+![Screenshot Output Unguided 2](output%20main2.png)
 
 
 ### 3. 
@@ -738,7 +738,7 @@ Pada `main3.cpp`, graph dibuat sama seperti soal 1, lalu program memanggil `Prin
 ### Output Unguided 3 :
 
 #### Output
-![Screenshot Output Unguided 3](output main3.png)
+![Screenshot Output Unguided 3](output%20main3.png)
 
 
 ## Kesimpulan
